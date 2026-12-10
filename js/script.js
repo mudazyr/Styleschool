@@ -1,4 +1,4 @@
-// 1. DATA: a list (array) of outfits. Each outfit is an object with named parts.
+
 const outfits = [
   { style: "casual", name: "Weekend Walk",
     items: ["Blue Checked Shirt", "Blue straight pant", "White sneakers", "Simple watch"],
@@ -17,31 +17,30 @@ const outfits = [
     why: "Streetwear mixes loose and fitted shapes. Keep to 2 or 3 main colors." },
 ];
 
-// 2. FIND the HTML elements we want to control
+
 const styleSelect = document.getElementById("styleSelect");
 const outfitCard = document.getElementById("outfitCard");
 const why = document.getElementById("why");
 
-// 3. FUNCTION: runs when the user clicks "Show Outfit"
-function showOutfit() {
-  const chosen = styleSelect.value;                          // e.g. "casual"
-  const matches = outfits.filter(o => o.style === chosen);   // keep outfits of that style
-  const pick = matches[Math.floor(Math.random() * matches.length)]; // choose one randomly
 
-  // Fill the card with the chosen outfit
+function showOutfit() {
+  const chosen = styleSelect.value;                          
+  const matches = outfits.filter(o => o.style === chosen);   
+  const pick = matches[Math.floor(Math.random() * matches.length)]; 
+
+  
   document.getElementById("outfitImage").src = "images/" + chosen + ".jpg";
   document.getElementById("outfitImage").alt = pick.name + " outfit";
   document.getElementById("outfitName").textContent = pick.name;
-  document.getElementById("outfitItems").innerHTML = "";     // clear old list
+  document.getElementById("outfitItems").innerHTML = "";     
   for (let i = 0; i < pick.items.length; i++) {
     document.getElementById("outfitItems").innerHTML += "<li>" + pick.items[i] + "</li>";
   }
   why.textContent = pick.why;
-  why.style.display = "none";                                // hide explanation again
-  outfitCard.style.display = "block";                        // show the card
+  why.style.display = "none";                                
+  outfitCard.style.display = "block";                        
 }
 
-// 4. FUNCTION: runs when the user clicks "Why this works?"
 function toggleWhy() {
   why.style.display = (why.style.display === "block") ? "none" : "block";
 }
