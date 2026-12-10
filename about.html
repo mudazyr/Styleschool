@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | StyleSchool</title>
+
+  <!-- One CSS file shared by every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html">StyleSchool</a>
+    <ul>
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="builder.html" >Outfit Builder</a></li>
+      <li><a href="lessons.html" >Lessons</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>About StyleSchool</h2>
+    <p style="max-width:600px;">StyleSchool is a small website that teaches fashion sense. Instead of only showing outfits, it explains why each outfit works, so you can learn to build your own.</p>
+  </section>
+
+  <!-- CONTACT FORM (HTML practice) -->
+  <section>
+    <h2>Send feedback</h2>
+    <form action="#" method="get">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="interest">Favorite style</label>
+      <select id="interest" name="interest">
+        <option>Casual</option><option>Smart Casual</option><option>Formal</option><option>Streetwear</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </section>
+</main>
+<footer><p>&copy; 2026 StyleSchool - Learn to Dress</p></footer>
+</body></html>

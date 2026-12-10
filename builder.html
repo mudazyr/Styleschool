@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outfit Builder | StyleSchool</title>
+ 
+  <!-- One CSS file shared by every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html">StyleSchool</a>
+    <ul>
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="builder.html" class="active">Outfit Builder</a></li>
+      <li><a href="lessons.html" >Lessons</a></li>
+      <li><a href="about.html" >About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h2>Outfit Builder</h2>
+  <p style="margin-bottom:20px;">Choose a style, then click the button to get an outfit.</p>
+
+  <!-- PICKER: dropdown + button -->
+  <div class="picker">
+    <select id="styleSelect">
+      <option value="casual">Casual</option>
+      <option value="smart-casual">Smart Casual</option>
+      <option value="formal">Formal</option>
+      <option value="streetwear">Streetwear</option>
+    </select>
+    <button class="btn" onclick="showOutfit()">Show Outfit</button>
+  </div>
+
+  <!-- OUTFIT CARD: hidden at first, JavaScript fills it and shows it -->
+  <article id="outfitCard">
+    <img id="outfitImage" src="" alt="">
+    <div class="card-text">
+      <h3 id="outfitName"></h3>
+      <ul id="outfitItems"></ul>
+      <button class="btn light" onclick="toggleWhy()">Why this works?</button>
+      <p id="why"></p>
+    </div>
+  </article>
+</main>
+<footer><p>&copy; 2026 StyleSchool - Learn to Dress</p></footer>
+<script src="js/script.js"></script>
+</body></html>
